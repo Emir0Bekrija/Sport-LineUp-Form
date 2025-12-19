@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Pricey</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="stylesheet"
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css"
+    />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <style>
+      .addPlayerButton:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+      }
+      .selected-players-box {
+        border: 2px dashed #337ab7;
+        padding: 15px;
+        min-height: 80px;
+        margin-bottom: 15px;
+        border-radius: 6px;
+        background-color: #f9f9f9;
+      }
+
+      .selected-players-box .player-item {
+        display: inline-block;
+        padding: 6px 10px;
+        margin: 5px;
+        background-color: #337ab7;
+        color: white;
+        border-radius: 4px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <form>
+      <div class="container jumbotron text-center">
+        <div class="jumbotron text-center">
+          <h1>Line Up</h1>
+          <p>Your favorite products all in one place</p>
+        </div>
+        <div class="sport-selection" id="productContainer">
+          <h3>Select Sport</h3>
+          <select id="sportSelect">
+            <option value="All">All</option>
+          </select>
+        </div>
+        <div class="add-player" id="productsList">
+          <h3>Add Player</h3>
+          <input class="addPlayer" type="text" />
+          <button class="addPlayerButton" disabled type="button">+</button>
+          <h4 class="message-player">
+            Please enter a valid full name (first and last).
+          </h4>
+        </div>
+        <div id="lineupContainer">
+          <h3>Your Line Up</h3>
+          <div id="selectedPlayersBox" class="selected-players-box"></div>
+          <h1>Available Players</h1>
+          <div id="lineupList"></div>
+          <select name="playerSelect" id="playerSelect"></select>
+        </div>
+        <div>
+          <button class="submit" type="button">SUBMIT LINEUP</button>
+          <h4>You need at least 3 players to submit a lineup.</h4>
+        </div>
+      </div>
+    </form>
+
+    <div class="container text-center">
+      <h2>Top Players</h2>
+      <!-- Player panels will be dynamically added here -->
+      <table class="table table-striped table-bordered" id="topPlayersTable">
+        <thead>
+          <tr>
+            <th>Rank</th>
+            <th>Player</th>
+            <th>Count</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </body>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="../js/lineup.js"></script>
+
+  <script></script>
+</html>
